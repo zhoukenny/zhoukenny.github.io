@@ -1,103 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<!-- Head -->
+<html lang="en" data-theme="personal">
 <head>
-  <!-- Important Metadata -->
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://kennyzhou.goatcounter.com; connect-src https://kennyzhou.goatcounter.com; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Kenny Zhou · Off the clock</title>
+  <meta name="description" content="Hi! I'm Kenny, a child pretending to be an adult. Music, video games and good food.">
+  <link rel="canonical" href="https://kennyzhou.com/">
+  <meta name="theme-color" content="#2B3FD4">
 
-  <!-- Website Metadata -->
-  <title>Kenny Zhou</title>
-  <meta name="author" content="Kenny Zhou">
-  <meta property="og:title" content="Kenny Zhou">
-  <meta property="og:site_name" content="Kenny Zhou">
-  <meta name="keywords" content="kenny, zhou, zhoukenny, kennyzhou, website">
-  <meta name="description" content="Kenny Zhou's Personal Website">
-  <meta name="og:description" content="Kenny Zhou's Personal Website">
-
-  <link rel="icon" href="images/favicons/favicon.ico">  
-  <meta property="og:image" content="images/favicons/favicon.ico">
-
-  <link rel="apple-touch-icon" sizes="57x57" href="images/favicons/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="images/favicons/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="images/favicons/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="images/favicons/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="images/favicons/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="images/favicons/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="images/favicons/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="images/favicons/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="images/favicons/android-icon-192x192.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="images/favicons/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
-  <link rel="manifest" href="images/favicons/manifest.json">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="images/favicons/ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
-
-
-  <link rel="canonical" href="https://www.kennyzhou.com">
-  <meta property="og:url" content="https://www.kennyzhou.com">
-  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kenny Zhou">
+  <meta property="og:title" content="Kenny Zhou · Off the clock">
+  <meta property="og:description" content="Hi! I'm Kenny, a child pretending to be an adult.">
+  <meta property="og:url" content="https://kennyzhou.com/">
+  <meta property="og:image" content="https://kennyzhou.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kenny Zhou, off the clock">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="styles/all.css">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-140687371-1"></script>
-  <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <link rel="preload" href="/assets/fonts/newsreader-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
 
-  gtag('config', 'UA-140687371-1');
-  gtag('set', {'user_id': 'USER_ID'}); // Set the user ID using signed-in user_id.
+  <!-- Cookie-free analytics: GoatCounter v2.7.0, served from this site. See /privacy.html -->
+  <script data-goatcounter="https://kennyzhou.goatcounter.com/count" async src="/assets/count.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kenny Zhou",
+    "url": "https://kennyzhou.com/",
+    "sameAs": ["https://zhoukenny.com/", "https://instagram.com/_zhoukenny"]
+  }
   </script>
-
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header>
-    <img src="images/background.jpg" alt="background img">
-    <nav>
-      <a href="https://kennyzhou.com">Personal</a>
-      <a href="https://zhoukenny.com">Professional</a>
-      <a href="mailto:kenny@kennyzhou.com">Contact</a> 
+  <header class="wrap site-header">
+    <a class="wordmark serif" href="/">kenny zhou</a>
+    <nav class="toggle" aria-label="Switch site">
+      <a href="https://zhoukenny.com/" data-goatcounter-click="switch-to-professional">Professional</a>
+      <a href="https://kennyzhou.com/" aria-current="page">Personal</a>
     </nav>
   </header>
 
-  <main>
-    <div id="pic">
-      <img src="images/Zhou_Kenny-Headshot.jpg" alt="Zhou_Kenny-Headshot.jpg">
-    </div>
-    <h1 id="title">Kenny Zhou</h1>
-    <div id="bio">
-      <p>Hi! I'm Kenny Zhou, a child pretending to be an adult!</p>
-      <p>I love listening to music, playing video games, and devouring delicious food.</p>
-      <p>
-        You can reach me at <a href="mailto:kenny@kennyzhou.com"><i class="fas fa-envelope fa-sm"></i> kenny@kennyzhou.com</a>.
-        <!-- Check out my <a href="/blog"><i class="fas fa-blog fa-sm"></i> blog!</a> -->
-      </p>
-    </div>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-h">
+      <div>
+        <p class="eyebrow">Off the clock</p>
+        <h1 id="hero-h" class="serif">Hi! I'm Kenny, a child pretending to be an adult.</h1>
+        <p class="lede">Music, video games and good food.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#things" data-goatcounter-click="btn-what-im-into">What I'm into</a>
+          <a class="btn btn-ghost" href="#contact" data-goatcounter-click="btn-say-hi">Say hi</a>
+        </div>
+      </div>
+      <picture>
+        <source srcset="/assets/headshot-320.webp 320w, /assets/headshot-640.webp 640w" sizes="(max-width: 52rem) 9rem, 20rem" type="image/webp">
+        <img class="portrait" src="/assets/headshot-640.jpg" srcset="/assets/headshot-320.jpg 320w, /assets/headshot-640.jpg 640w" sizes="(max-width: 52rem) 9rem, 20rem" width="640" height="640" fetchpriority="high" alt="Portrait of Kenny Zhou">
+      </picture>
+    </section>
+
+    <section class="band" aria-labelledby="band-h">
+      <div class="wrap">
+        <h2 id="band-h">Now · [MONTH 2026]</h2>
+        <ul class="trio">
+          <li><p class="serif">Listening</p><p>[ALBUM — ARTIST]</p></li>
+          <li><p class="serif">Playing</p><p>[GAME]</p></li>
+          <li><p class="serif">Eating</p><p>[LATEST FAVORITE SPOT]</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="things" aria-labelledby="things-h">
+      <h2 id="things-h" class="serif">Things I love</h2>
+      <ul class="cards">
+        <li><a class="card" href="https://open.spotify.com/user/crayzeekay" data-goatcounter-click="ext-spotify-card" data-goatcounter-title="Spotify (card)"><p class="eyebrow">Music</p><h3 class="serif">Mostly jazz, plus whatever's on repeat</h3><p>Playlists on Spotify</p></a></li>
+        <li><article class="card"><p class="eyebrow">Games</p><h3 class="serif">[A game you'd recommend to anyone]</h3><p>[One-line why]</p></article></li>
+        <li><a class="card" href="https://kennyzhou.yelp.com" data-goatcounter-click="ext-yelp-card" data-goatcounter-title="Yelp (card)"><p class="eyebrow">Food</p><h3 class="serif">Always hunting for the next great meal</h3><p>Reviews on Yelp</p></a></li>
+      </ul>
+    </section>
+
+    <section class="wrap section" aria-labelledby="spots-h">
+      <h2 id="spots-h" class="serif">Favorite spots</h2>
+      <ol class="rows">
+        <li><p><strong>[RESTAURANT]</strong> · [What to order]</p><p class="when">[City]</p></li>
+        <li><p><strong>[RESTAURANT]</strong> · [What to order]</p><p class="when">[City]</p></li>
+        <li><p><strong>[RESTAURANT]</strong> · [What to order]</p><p class="when">[City]</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div>
+          <h2 id="contact-h" class="serif">Say hi.</h2>
+          <a class="email" href="mailto:kenny@kennyzhou.com" data-goatcounter-click="email">kenny@kennyzhou.com</a>
+        </div>
+        <nav aria-label="Elsewhere">
+          <ul>
+            <li><a href="https://instagram.com/_zhoukenny" rel="me" data-goatcounter-click="ext-instagram">Instagram</a></li>
+            <li><a href="https://open.spotify.com/user/crayzeekay" rel="me" data-goatcounter-click="ext-spotify">Spotify</a></li>
+            <li><a href="https://kennyzhou.yelp.com" rel="me" data-goatcounter-click="ext-yelp">Yelp</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div id="social">
-      <a class="icon" href="https://open.spotify.com/user/crayzeekay"><i class="fab fa-spotify"></i></a>
-      <!-- <a class="icon" href="https://fb.com/100001067829571"><i class="fab fa-facebook"></i></a> -->
-      <a class="icon" href="https://instagram.com/_zhoukenny"><i class="fab fa-instagram"></i></a>
-      <a class="icon" href="https://kennyzhou.yelp.com"><i class="fab fa-yelp"></i></a>
-      <!-- https://reddit.com/u/zhoukenny -->
-      <a class="icon" href="mailto:kenny@kennyzhou.com"><i class="fas fa-envelope"></i></a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Kenny Zhou</p>
+      <p>No cookies. Visits counted anonymously. <a href="/privacy.html">Privacy</a></p>
     </div>
   </footer>
-
 </body>
-
 </html>
